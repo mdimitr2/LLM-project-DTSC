@@ -7,9 +7,9 @@ from typing import List, Union
 from schema import Record
 from openai import OpenAI
 
-ENDPOINT = os.environ.get("OPENAI_BASE_URL", "https://cdong1--azure-proxy-web-app.modal.run")
-API_KEY = os.environ.get("OPENAI_API_KEY", "supersecretkey")
-DEPLOYMENT = os.environ.get("OPENAI_MODEL", "gpt-4o")
+ENDPOINT = os.environ.get("OPENAI_BASE_URL", )
+API_KEY = os.environ.get("OPENAI_API_KEY", "")
+DEPLOYMENT = os.environ.get("OPENAI_MODEL", ")
 
 client = OpenAI(base_url=ENDPOINT, api_key=API_KEY)
 
